@@ -34,13 +34,11 @@
 
 - `MSN-01` **[from-forecast-to-shelf](https://github.com/HUONSopanha/from-forecast-to-shelf)** · M5 retail demand forecasting and inventory replenishment, FOODS / CA_1 / top 50. LightGBM RMSSE 0.614, 98.85% fill rate.  
   <sub>Python · LightGBM · SARIMAX</sub>
-- `MSN-02` **InnerEcho** · Khmer audio-learning AI tutor: mBERT retrieval, LLaMA-3-8B QLoRA, ChromaDB, Whisper Khmer ASR, MMS-TTS. Recall@5 97.4%.  
-  <sub>RAG · Khmer NLP · Speech</sub>
-- `MSN-03` **Cardiometabolic risk, REDA LAB** · Cambodia WHO STEPS 2010, n = 5,124, soft-voting ensemble with SHAP. ROC-AUC 0.7794.  
+- `MSN-02` **Cardiometabolic risk, REDA LAB** · Cambodia WHO STEPS 2010, n = 5,124, soft-voting ensemble with SHAP. ROC-AUC 0.7794.  
   <sub>Statistics · Machine learning</sub>
-- `MSN-04` **[Sales-Performance-Analysis](https://github.com/HUONSopanha/Sales-Performance-Analysis)** · Food-delivery data engineering with Python, MySQL, MongoDB and PySpark.  
+- `MSN-03` **[Sales-Performance-Analysis](https://github.com/HUONSopanha/Sales-Performance-Analysis)** · Food-delivery data engineering with Python, MySQL, MongoDB and PySpark.  
   <sub>ETL · SQL · PySpark</sub>
-- `MSN-05` **[number_recogniction-](https://github.com/HUONSopanha/number_recogniction-)** · 6-layer neural network from scratch in raw PyTorch tensors on MNIST, 96.77% test accuracy.  
+- `MSN-04` **[number_recogniction-](https://github.com/HUONSopanha/number_recogniction-)** · 6-layer neural network from scratch in raw PyTorch tensors on MNIST, 96.77% test accuracy.  
   <sub>PyTorch · Deep learning</sub>
 
 <p align="center">
